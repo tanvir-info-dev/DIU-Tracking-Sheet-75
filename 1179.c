@@ -16,11 +16,7 @@ int main()
             for(int j=0 ; j<5 ; j++){
                 printf("par[%d] = %d\n",j,par[j]);
             }
-            // for(int j=0 ; j<5 ; j++){
-            //     printf("impar[%d] = %d\n",j,impar[j]);
-            // }
             p=0;
-            // ip=0;
         }
     }
 
