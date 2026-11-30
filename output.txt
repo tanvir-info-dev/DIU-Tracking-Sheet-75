@@ -1,5 +1,3 @@
-N
-Y
-Y
-Y
-N
+co
+inptu
+e
