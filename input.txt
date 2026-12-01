@@ -1,4 +1,5 @@
-3
-Computers account for only 5% of the country's commercial electricity consumption.
-Input
-frequency letters 
+11 9 2 3
+7 8 3 2
+10 15 3 7
+8 9 3 2
+0 0 0 0 
